@@ -4,14 +4,16 @@
 ================================ */
 
 :root {
-    --background: #faf7f2;
-    --surface: #f1eae1;
-    --white: #ffffff;
-    --text: #352c29;
-    --muted: #82756e;
-    --accent: #a77c68;
-    --accent-dark: #86604f;
-    --border: #e6ddd3;
+    color-scheme: dark;
+
+    --background: #2b1e13;
+    --surface: #352719;
+    --white: #f5eee6;
+    --text: #eee2d5;
+    --muted: #b6a393;
+    --accent: #b58b78;
+    --accent-dark: #966c59;
+    --border: #574331;
 
     --font-heading: "Playfair Display", serif;
     --font-body: "DM Sans", sans-serif;
@@ -121,9 +123,9 @@ h2 span {
     top: 0;
     z-index: 1000;
     width: 100%;
-    background: rgba(250, 247, 242, 0.94);
+    background: rgba(43, 30, 19, 0.94);
     backdrop-filter: blur(15px);
-    border-bottom: 1px solid rgba(230, 221, 211, 0.7);
+    border-bottom: 1px solid rgba(87, 67, 49, 0.7);
 }
 
 .header-container {
@@ -383,7 +385,7 @@ h2 span {
 
 .service-card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 15px 40px rgba(53, 44, 41, 0.08);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
 }
 
 .service-image {
@@ -514,14 +516,14 @@ h2 span {
 .booking-decoration {
     font-family: var(--font-heading);
     font-size: 3.5rem;
-    color: rgba(167, 124, 104, 0.17);
+    color: rgba(181, 139, 120, 0.2);
     letter-spacing: 5px;
 }
 
 .booking-form {
     background: var(--background);
     padding: 45px;
-    box-shadow: 0 15px 45px rgba(53, 44, 41, 0.05);
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
 }
 
 .booking-form h3 {
@@ -547,11 +549,12 @@ h2 span {
     width: 100%;
     padding: 14px 15px;
     border: 1px solid var(--border);
-    background: var(--white);
+    background: var(--surface);
     color: var(--text);
     outline: none;
     font-size: 0.85rem;
     transition: border-color 0.3s ease;
+    color-scheme: dark;
 }
 
 .form-group input:focus,
@@ -571,7 +574,7 @@ h2 span {
 .form-message {
     margin-top: 15px;
     font-size: 0.85rem;
-    color: var(--accent-dark);
+    color: var(--accent);
 }
 
 /* ================================
@@ -624,7 +627,7 @@ h2 span {
 
 .footer {
     padding: 35px 0 20px;
-    background: #352c29;
+    background: #21170f;
     color: var(--white);
 }
 
@@ -745,7 +748,7 @@ h2 span {
         padding: 0;
         border: 1px solid var(--border);
         border-radius: 6px;
-        background: var(--background);
+        background: var(--surface);
         cursor: pointer;
         position: relative;
         z-index: 1003;
@@ -756,7 +759,7 @@ h2 span {
         width: 24px;
         height: 2px;
         border-radius: 2px;
-        background: #a77c68;
+        background: var(--accent);
         transition: transform 0.3s ease, opacity 0.3s ease;
     }
 
@@ -784,7 +787,7 @@ h2 span {
         align-items: center;
         gap: 24px;
         padding: 90px 20px 30px;
-        background: #faf7f2;
+        background: var(--background);
         transform: translateX(100%);
         transition: transform 0.35s ease;
         z-index: 1001;
