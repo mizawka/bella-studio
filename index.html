@@ -1,0 +1,468 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="BELLA Studio — salon piękności. Odkryj profesjonalne zabiegi kosmetyczne, manicure, stylizację włosów i makijaż.">
+
+    <title>BELLA Studio | Salon Piękności</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-container">
+
+            <a href="#home" class="logo">
+                BELLA<span>.</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Otwórz menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav" id="nav">
+                <a href="#home">Strona główna</a>
+                <a href="#about">O nas</a>
+                <a href="#services">Usługi</a>
+                <a href="#gallery">Galeria</a>
+                <a href="#contact">Kontakt</a>
+                <a href="#booking" class="nav-button">Umów wizytę</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <span class="eyebrow">WITAJ W BELLA STUDIO</span>
+
+                <h1>
+                    Odkryj swoje
+                    <span>naturalne piękno.</span>
+                </h1>
+
+                <p>
+                    Chwila relaksu, profesjonalna pielęgnacja
+                    i piękno, które zaczyna się od Ciebie.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#booking" class="button button-primary">
+                        Umów wizytę
+                    </a>
+
+                    <a href="#services" class="button button-outline">
+                        Nasze usługi
+                    </a>
+                </div>
+
+                <div class="hero-note">
+                    <span class="hero-line"></span>
+                    <span>PIĘKNO W KAŻDYM DETALU</span>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="images/salon-interior.jpg"
+                    alt="Eleganckie wnętrze BELLA Studio"
+                >
+
+                <div class="hero-image-label">
+                    <span>Twoje miejsce</span>
+                    <strong>pełne piękna</strong>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="about section" id="about">
+
+            <div class="container about-grid">
+
+                <div class="about-image">
+                    <img
+                        src="images/salon-details.jpg"
+                        alt="Eleganckie detale salonu kosmetycznego"
+                    >
+                </div>
+
+                <div class="about-content">
+                    <span class="eyebrow">POZNAJ BELLA STUDIO</span>
+
+                    <h2>
+                        Piękno zaczyna się
+                        <span>od chwili dla siebie.</span>
+                    </h2>
+
+                    <p>
+                        W BELLA Studio wierzymy, że każda kobieta
+                        zasługuje na chwilę odpoczynku i troski o siebie.
+                    </p>
+
+                    <p>
+                        Tworzymy przyjazną przestrzeń, w której
+                        profesjonalna pielęgnacja łączy się
+                        z relaksem i indywidualnym podejściem.
+                    </p>
+
+                    <a href="#contact" class="text-link">
+                        Poznaj nas bliżej →
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICES -->
+        <section class="services section" id="services">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">CO MOŻEMY DLA CIEBIE ZROBIĆ?</span>
+                    <h2>Nasze <span>usługi</span></h2>
+                    <p>
+                        Zadbaj o siebie i poczuj się wyjątkowo.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+
+                    <article class="service-card">
+                        <div class="service-image">
+                            <img
+                                src="images/facial-treatment.jpg"
+                                alt="Profesjonalny zabieg pielęgnacyjny twarzy"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <div class="service-info">
+                            <span class="service-number">01</span>
+                            <h3>Pielęgnacja twarzy</h3>
+                            <p>
+                                Zabiegi pielęgnacyjne dopasowane
+                                do potrzeb Twojej skóry.
+                            </p>
+                            <a href="#booking">Umów wizytę →</a>
+                        </div>
+                    </article>
+
+
+                    <article class="service-card">
+                        <div class="service-image">
+                            <img
+                                src="images/manicure.jpg"
+                                alt="Profesjonalny manicure"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <div class="service-info">
+                            <span class="service-number">02</span>
+                            <h3>Manicure</h3>
+                            <p>
+                                Zadbane dłonie i perfekcyjny wygląd
+                                paznokci.
+                            </p>
+                            <a href="#booking">Umów wizytę →</a>
+                        </div>
+                    </article>
+
+
+                    <article class="service-card">
+                        <div class="service-image">
+                            <img
+                                src="images/hair-styling.jpg"
+                                alt="Profesjonalna stylizacja włosów"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <div class="service-info">
+                            <span class="service-number">03</span>
+                            <h3>Stylizacja włosów</h3>
+                            <p>
+                                Fryzury, które podkreślają
+                                Twój indywidualny styl.
+                            </p>
+                            <a href="#booking">Umów wizytę →</a>
+                        </div>
+                    </article>
+
+
+                    <article class="service-card">
+                        <div class="service-image">
+                            <img
+                                src="images/makeup.jpg"
+                                alt="Profesjonalny makijaż"
+                                loading="lazy"
+                            >
+                        </div>
+
+                        <div class="service-info">
+                            <span class="service-number">04</span>
+                            <h3>Makijaż</h3>
+                            <p>
+                                Makijaż na wyjątkowe okazje
+                                i ważne chwile.
+                            </p>
+                            <a href="#booking">Umów wizytę →</a>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUOTE -->
+        <section class="quote-section">
+            <div class="container">
+                <span class="eyebrow">CHWILA TYLKO DLA CIEBIE</span>
+
+                <h2>
+                    „Prawdziwe piękno nie wymaga perfekcji.
+                    Wymaga troski.”
+                </h2>
+
+                <p>BELLA STUDIO</p>
+            </div>
+        </section>
+
+
+        <!-- GALLERY -->
+        <section class="gallery section" id="gallery">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">NASZA PRZESTRZEŃ</span>
+                    <h2>Galeria <span>piękna</span></h2>
+                    <p>
+                        Poznaj atmosferę BELLA Studio.
+                    </p>
+                </div>
+
+                <div class="gallery-grid">
+
+                    <div class="gallery-item gallery-large">
+                        <img
+                            src="images/salon-interior.jpg"
+                            alt="Wnętrze salonu"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="gallery-item">
+                        <img
+                            src="images/manicure.jpg"
+                            alt="Manicure"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="gallery-item">
+                        <img
+                            src="images/makeup.jpg"
+                            alt="Makijaż"
+                            loading="lazy"
+                        >
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOOKING -->
+        <section class="booking section" id="booking">
+
+            <div class="container booking-grid">
+
+                <div class="booking-content">
+                    <span class="eyebrow">ZAPRASZAMY DO BELLA STUDIO</span>
+
+                    <h2>
+                        Zarezerwuj
+                        <span>chwilę dla siebie.</span>
+                    </h2>
+
+                    <p>
+                        Wypełnij formularz, a skontaktujemy się
+                        z Tobą, aby potwierdzić termin wizyty.
+                    </p>
+
+                    <div class="booking-decoration">
+                        BELLA STUDIO
+                    </div>
+                </div>
+
+
+                <form class="booking-form" id="booking-form">
+
+                    <h3>Umów wizytę</h3>
+
+                    <div class="form-group">
+                        <label for="name">Imię i nazwisko</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Twoje imię"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Adres e-mail</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="twoj@email.com"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Wybierz usługę</label>
+
+                        <select id="service" name="service" required>
+                            <option value="">Wybierz usługę</option>
+                            <option value="Pielęgnacja twarzy">Pielęgnacja twarzy</option>
+                            <option value="Manicure">Manicure</option>
+                            <option value="Stylizacja włosów">Stylizacja włosów</option>
+                            <option value="Makijaż">Makijaż</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Preferowany termin</label>
+                        <input
+                            type="date"
+                            id="date"
+                            name="date"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Dodatkowe informacje</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="4"
+                            placeholder="Napisz coś więcej (opcjonalnie)"
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="button button-primary">
+                        Wyślij zgłoszenie
+                    </button>
+
+                    <p class="form-message" id="form-message" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="contact section" id="contact">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">JESTEŚMY TUTAJ DLA CIEBIE</span>
+                    <h2>Skontaktuj się <span>z nami</span></h2>
+                </div>
+
+                <div class="contact-grid">
+
+                    <div class="contact-item">
+                        <span class="contact-icon">01</span>
+                        <h3>Adres</h3>
+                        <p>Przykładowa 10, Polska</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <span class="contact-icon">02</span>
+                        <h3>Telefon</h3>
+                        <p>+48 000 000 000</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <span class="contact-icon">03</span>
+                        <h3>E-mail</h3>
+                        <p>kontakt@example.com</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <a href="#home" class="logo">
+                BELLA<span>.</span>
+            </a>
+
+            <p>
+                © 2026 BELLA Studio. Wszelkie prawa zastrzeżone.
+            </p>
+
+            <a href="#home" class="back-to-top">
+                Powrót na górę ↑
+            </a>
+
+        </div>
+
+        <p class="demo-notice">
+            Projekt demonstracyjny — BELLA Studio nie jest prawdziwym salonem.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
