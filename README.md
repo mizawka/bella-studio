@@ -25,5 +25,6 @@ A modern and elegant website concept for a beauty studio.
 BELLA Studio is a personal front-end portfolio project created to practice web development, responsive design, and user interface development.
 
 ---
+<img width="1916" height="1066" alt="BELLA" src="https://github.com/user-attachments/assets/e64003e0-1c87-4eff-b120-1b940e091f03" />
 
 **Created by MERZOST**
